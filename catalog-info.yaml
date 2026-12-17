@@ -1,0 +1,16 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: repo-thongs
+  title: Thongs
+  description: Thongs is a Swift library for composing attributed strings.
+  annotations:
+    github.com/project-slug: stockmanncom/Thongs
+    backstage.io/techdocs-ref: dir:.
+  links:
+  - title: Source repository
+    url: https://github.com/stockmanncom/Thongs
+spec:
+  type: repository
+  lifecycle: unknown
+  owner: group:default/unconfirmed-maintainers

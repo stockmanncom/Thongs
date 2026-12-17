@@ -1,0 +1,8 @@
+site_name: Thongs
+repo_url: https://github.com/stockmanncom/Thongs
+edit_uri: edit/backstage/docs/backstage/
+docs_dir: docs/backstage
+plugins:
+- techdocs-core
+nav:
+- Overview: index.md
