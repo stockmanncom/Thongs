@@ -14,3 +14,6 @@ spec:
   type: repository
   lifecycle: unknown
   owner: group:default/unconfirmed-maintainers
+  # Source review at f4058632585a25991c23fc5de695172f36070490
+  # The Swift library styles attributed text supplied by its caller. The example and unit tests establish no service integration.
+  integrations: []
